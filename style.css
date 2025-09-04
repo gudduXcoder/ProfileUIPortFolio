@@ -1,0 +1,68 @@
+ body {
+            cursor: none;
+            background: url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/791381b9-9de8-46c3-bc78-f31139534b51.png') no-repeat center center fixed;
+            background-size: cover;
+        }
+        #cursor {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 15px;
+            height: 15px;
+            background-color: #00ffff;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            box-shadow: 0 0 20px #00ffff;
+        }
+        .sidebar {
+            background: rgba(0, 0, 0, 0.9);
+            border-right: 2px solid #00ffff;
+            width: 250px;
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            z-index: 1000;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        .main-content {
+            margin-left: 250px;
+            padding: 20px;
+        }
+        .terminal {
+            border: 1px solid #00ffff;
+            background: rgba(0, 0, 0, 0.9);
+            color: #00ffff;
+            font-size: 16px;
+        }
+        .glitch {
+            animation: cyber_glitch 2s infinite;
+        }
+        @keyframes cyber_glitch {
+            0%, 100% { clip-path: inset(0 0 0 0); }
+            20% { clip-path: inset(20px 0 0 0); }
+            40% { clip-path: inset(0 20px 0 0); }
+            60% { clip-path: inset(0 0 20px 0); }
+            80% { clip-path: inset(20px 20px 20px 20px); }
+        }
+        .neon-border {
+            box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, inset 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+        .skill-bar {
+            background: rgba(0, 255, 255, 0.2);
+            border-radius: 5px;
+            height: 20px;
+            position: relative;
+        }
+        .skill-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #00ffff, #0080ff);
+            border-radius: 5px;
+            animation: fill 2s ease-in-out;
+        }
+        @keyframes fill {
+            from { width: 0%; }
+            to { width: var(--width); }
+        }
